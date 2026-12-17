@@ -1,0 +1,38 @@
+# Public research API catalogue
+
+- **Wikipedia** (Knowledge) — Search and summaries. Auth: No key. CORS: Usually CORS. Licence/terms: CC BY-SA content. Endpoint: `https://en.wikipedia.org/w/api.php`
+- **Wikidata** (Knowledge) — Structured entities. Auth: No key. CORS: Usually CORS. Licence/terms: CC0 data. Endpoint: `https://www.wikidata.org/w/api.php`
+- **OpenAlex** (Research) — Papers and authors. Auth: No key. CORS: CORS. Licence/terms: Open data. Endpoint: `https://api.openalex.org/works`
+- **Crossref** (Research) — DOI metadata. Auth: No key. CORS: CORS. Licence/terms: Open metadata. Endpoint: `https://api.crossref.org/works`
+- **arXiv** (Research) — Preprints. Auth: No key. CORS: Server/proxy often. Licence/terms: Respect terms. Endpoint: `https://export.arxiv.org/api/query`
+- **Semantic Scholar** (Research) — Paper graph. Auth: Optional key. CORS: CORS varies. Licence/terms: Rate limits. Endpoint: `https://api.semanticscholar.org/graph/v1/paper/search`
+- **Europe PMC** (Research) — Biomedical literature. Auth: No key. CORS: CORS. Licence/terms: Open. Endpoint: `https://www.ebi.ac.uk/europepmc/webservices/rest/search`
+- **PubMed E-utilities** (Research) — Medical literature. Auth: Optional key. CORS: Server preferred. Licence/terms: NCBI terms. Endpoint: `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi`
+- **GitHub REST** (Code) — Repos, issues, code metadata. Auth: Optional token. CORS: CORS. Licence/terms: Rate limits. Endpoint: `https://api.github.com/search/repositories`
+- **Hacker News Algolia** (News) — Tech news search. Auth: No key. CORS: CORS. Licence/terms: Public. Endpoint: `https://hn.algolia.com/api/v1/search`
+- **GDELT** (News) — Global news events. Auth: No key. CORS: CORS varies. Licence/terms: 15-min updates. Endpoint: `https://api.gdeltproject.org/api/v2/doc/doc`
+- **Internet Archive** (Archives) — Books, media, web archives. Auth: No key. CORS: CORS varies. Licence/terms: Item licences vary. Endpoint: `https://archive.org/advancedsearch.php`
+- **Open Library** (Books) — Book metadata. Auth: No key. CORS: CORS. Licence/terms: Open. Endpoint: `https://openlibrary.org/search.json`
+- **Common Crawl** (Web) — Web crawl index. Auth: No key. CORS: Server. Licence/terms: Respect robots/terms. Endpoint: `https://index.commoncrawl.org/collinfo.json`
+- **OpenStreetMap Nominatim** (Maps) — Geocoding. Auth: No key. CORS: CORS. Licence/terms: ODbL, strict policy. Endpoint: `https://nominatim.openstreetmap.org/search`
+- **Open-Meteo** (Weather) — Forecasts. Auth: No key. CORS: CORS. Licence/terms: CC BY 4.0. Endpoint: `https://api.open-meteo.com/v1/forecast`
+- **USGS Earthquakes** (Earth) — Earthquakes. Auth: No key. CORS: CORS. Licence/terms: Public. Endpoint: `https://earthquake.usgs.gov/fdsnws/event/1/query`
+- **NASA EONET** (Earth) — Natural events. Auth: No key. CORS: CORS. Licence/terms: Public. Endpoint: `https://eonet.gsfc.nasa.gov/api/v3/events`
+- **OpenAQ** (Environment) — Air quality. Auth: Free key. CORS: CORS. Licence/terms: Key required. Endpoint: `https://api.openaq.org/v3/locations`
+- **World Bank** (Macro) — Country indicators. Auth: No key. CORS: CORS. Licence/terms: Open. Endpoint: `https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL`
+- **SEC EDGAR** (Finance) — Company filings. Auth: No key. CORS: Server/User-Agent. Licence/terms: SEC fair access. Endpoint: `https://data.sec.gov/submissions/CIK##########.json`
+- **Frankfurter FX** (Finance) — Currency rates. Auth: No key. CORS: CORS. Licence/terms: Open. Endpoint: `https://api.frankfurter.app/latest`
+- **CoinGecko** (Finance) — Crypto prices. Auth: Optional key. CORS: CORS varies. Licence/terms: Free limits. Endpoint: `https://api.coingecko.com/api/v3/simple/price`
+- **data.gouv.fr** (Government) — French open data. Auth: No key. CORS: CORS. Licence/terms: Licences vary. Endpoint: `https://www.data.gouv.fr/api/1/datasets/`
+- **US Federal Register** (Government) — US rules/notices. Auth: No key. CORS: CORS. Licence/terms: Public. Endpoint: `https://www.federalregister.gov/api/v1/documents.json`
+- **GBIF** (Nature) — Species occurrences. Auth: No key. CORS: CORS. Licence/terms: Filter CC0. Endpoint: `https://api.gbif.org/v1/occurrence/search`
+- **CISA KEV** (Cyber) — Known exploited vulns. Auth: No key. CORS: Server often. Licence/terms: Public. Endpoint: `https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json`
+- **NVD CVE** (Cyber) — Vulnerabilities. Auth: Optional key. CORS: CORS varies. Licence/terms: Rate limits. Endpoint: `https://services.nvd.nist.gov/rest/json/cves/2.0`
+- **FIRST EPSS** (Cyber) — Exploit probability. Auth: No key. CORS: CORS. Licence/terms: Public. Endpoint: `https://api.first.org/data/v1/epss`
+- **TfL** (Transport) — London transport. Auth: Optional key. CORS: CORS. Licence/terms: TfL terms. Endpoint: `https://api.tfl.gov.uk/Line/Mode/tube/Status`
+- **CityBikes** (Transport) — Bike share. Auth: No key. CORS: CORS. Licence/terms: Open. Endpoint: `https://api.citybik.es/v2/networks`
+- **OpenF1** (Sport) — Formula 1 historical data. Auth: No key. CORS: CORS. Licence/terms: Not live timing. Endpoint: `https://api.openf1.org/v1/sessions`
+- **REST Countries** (Reference) — Country facts. Auth: No key. CORS: CORS. Licence/terms: Open. Endpoint: `https://restcountries.com/v3.1/all`
+- **Met Museum** (Culture) — Open-access art. Auth: No key. CORS: CORS. Licence/terms: CC0 subset. Endpoint: `https://collectionapi.metmuseum.org/public/collection/v1/search`
+- **Art Institute Chicago** (Culture) — Art collection. Auth: No key. CORS: CORS. Licence/terms: Check item rights. Endpoint: `https://api.artic.edu/api/v1/artworks/search`
+- **RSS / Atom** (News) — Publisher feeds. Auth: No key. CORS: Proxy often. Licence/terms: Publisher terms. Endpoint: `Any public feed URL`

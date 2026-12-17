@@ -1,0 +1,10 @@
+{
+  "name": "agent-foundry-studio",
+  "version": "3.0.0",
+  "description": "One sentence to an AI agent organization, with free AI skill generation and one-click/guided connect to GitHub, Claude Code, Cursor, Codex, Copilot, Gemini, Grok, OpenClaw and MCP.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/run-tests.js",
+    "start": "python3 -m http.server 8000"
+  }
+}

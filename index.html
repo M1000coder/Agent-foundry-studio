@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Foundry Studio — one sentence to an AI agent organization</title>
+<meta name="description" content="Write one sentence, get an AI agent organization with scored skills, then connect it to GitHub, Claude Code, Cursor, Codex, Copilot, Gemini, Grok, OpenClaw and MCP with one-click install links and guided packs. Free and MIT.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Free · MIT · No account · No personal data</p>
+    <h1>🏭 Agent Foundry Studio</h1>
+    <p class="lead">Type <strong>one sentence</strong>. Click once. Get a whole AI organization: <strong>Chief → Directors → Managers → Specialists → Verifiers</strong>, with skills, workflows, tools, permissions and evals — then export it to your agentic tool.</p>
+    <div class="steps-nav">
+      <button data-step="1" class="active">1 · Mission</button>
+      <button data-step="2">2 · Organization</button>
+      <button data-step="3">3 · Connect + Export</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section id="step1" class="panel">
+    <h2>1 · What do you want?</h2>
+    <p class="muted">One sentence is enough. The studio guesses the team, expertise and hierarchy. You can edit everything after.</p>
+    <label class="big-label">✍️ Your sentence
+      <textarea id="oneSentence" rows="2" placeholder="Example: Create a TikTok marketing agency for a small shop">Create a TikTok marketing agency for a small shop</textarea>
+    </label>
+    <div id="examples" class="examples"></div>
+    <button id="quickGenerate" class="primary big huge">🚀 Create my agent team</button>
+    <div class="guide">
+      <b>Guided assistant</b>
+      <div class="grid3">
+        <label>For who? <input id="guideWho" placeholder="small shop, students, me…"></label>
+        <label>Result wanted <input id="guideResult" placeholder="sales, lessons, app, report…"></label>
+        <label>Team size
+          <select id="guideSize"><option value="solo">Small</option><option value="team" selected>Normal</option><option value="company">Big</option><option value="empire">Huge</option></select>
+        </label>
+      </div>
+      <button id="guideBuild">🧭 Build sentence for me</button>
+      <span class="muted">Optional. No account, no key, nothing stored.</span>
+    </div>
+    <details class="ai-box">
+      <summary>Advanced options (name, mission, expertise, autonomy)</summary>
+      <div id="templates" class="templates"></div>
+      <label>Organization name <input id="name" value="My Agent Crew"></label>
+      <label>Mission <textarea id="mission" rows="3">Build, test, secure and ship a reliable software product from a simple idea.</textarea></label>
+      <label>Expertise needed <textarea id="expertise" rows="2">product engineering, architecture, QA, security and DevOps</textarea></label>
+      <div class="grid3">
+        <label>Size <select id="size"><option value="solo">Solo crew</option><option value="team" selected>Team</option><option value="company">Company</option><option value="empire">Empire</option></select></label>
+        <label>Autonomy <select id="autonomy"><option value="supervised" selected>Supervised (recommended)</option><option value="autonomous">Autonomous in workspace</option></select></label>
+        <label>Language <input id="language" value="English"></label>
+      </div>
+      <button id="generate" class="primary big">⚙️ Generate with advanced options</button>
+    </details>
+  </section>
+
+  <section id="step2" class="panel hidden">
+    <h2>2 · Your organization</h2>
+    <div id="stats" class="stats"></div>
+    <div class="layout">
+      <div>
+        <h3>Hierarchy</h3>
+        <div id="orgchart" class="orgchart"></div>
+        <h3>Simulate a mission</h3>
+        <label>Task <input id="simTask" placeholder="Example: research competitors and draft a launch plan"></label>
+        <button id="simulate" class="primary">▶️ Simulate Chief → divisions → verification</button>
+        <div id="simulation" class="chat"></div>
+      </div>
+      <div>
+        <h3>Edit selected agent</h3>
+        <div id="editor" class="editor muted">Click an agent in the hierarchy.</div>
+        <h3>✨ Create skills with AI</h3>
+        <div class="ai-panel">
+          <label>AI connector
+            <select id="aiProvider"></select>
+          </label>
+          <p id="aiProviderInfo" class="muted"></p>
+          <div class="grid2">
+            <label>Endpoint <input id="aiEndpoint"></label>
+            <label>Model <input id="aiModel"></label>
+          </div>
+          <label>API key (memory only, cleared after use) <input id="aiKey" type="password" autocomplete="off" placeholder="Empty for local generator / Ollama / LM Studio"></label>
+          <label class="check"><input id="aiResearch" type="checkbox" checked> Search public sources first and attach them</label>
+          <div class="export-actions">
+            <button id="aiSkillsSelected" class="primary">✨ Skills for selected agent</button>
+            <button id="aiSkillsAll">✨ Skills for ALL agents</button>
+            <button id="aiTest">Test connector</button>
+          </div>
+          <p id="aiStatus" class="muted">Local generator works with no key. Cloud AI only receives the mission + selected agent, never your key in exports.</p>
+          <div id="skillPackPreview"></div>
+        </div>
+        <h3>Skills</h3>
+        <input id="skillSearch" placeholder="Search skills…">
+        <div id="skills" class="chips"></div>
+        <h3>Public research APIs</h3>
+        <input id="apiSearch" placeholder="Search APIs: research, maps, finance…">
+        <div id="apis" class="apis"></div>
+        <h3>Live public research</h3>
+        <label>Query <input id="researchQuery" placeholder="Search Wikipedia, OpenAlex, Crossref, Hacker News, GitHub…"></label>
+        <button id="researchBtn" class="primary">🔎 Search public sources</button>
+        <div id="researchResults" class="results"></div>
+      </div>
+    </div>
+    <button class="primary big" data-goto="3">Continue to connect + export →</button>
+  </section>
+
+  <section id="step3" class="panel hidden">
+    <h2>3 · Connect it to your agentic AI</h2>
+    <p>As automatic as each platform allows — <strong>no password, no silent account creation</strong>. You confirm every install/sign-in inside the platform.</p>
+    <p class="muted">🟢 <strong>Direct</strong> = one-click install link / prefilled form · 🟡 <strong>Guided</strong> = download pack + open platform + few clicks · ⚪ <strong>Manual</strong> = copy Chief prompt (chat-only simulation)</p>
+    <div id="connectGrid" class="connect-grid"></div>
+    <p id="connectStatus" class="muted" role="status"></p>
+    <h3>Or download everything</h3>
+    <p>One ZIP recreates the same organization in <strong>GitHub, Claude Code, Cursor, Codex, Copilot, Gemini, Grok, OpenClaw</strong> and generic <strong>MCP</strong> clients.</p>
+    <div class="export-actions">
+      <button id="downloadZip" class="primary big">⬇️ Download complete repository ZIP</button>
+      <button id="downloadJson">organization.json</button>
+      <button id="downloadAgents">AGENTS.md</button>
+      <button id="copyChief">Copy Chief prompt</button>
+    </div>
+    <p id="exportStats" class="muted"></p>
+    <input id="fileSearch" placeholder="Search exported files…">
+    <div id="fileList" class="files"></div>
+    <h3>Preview</h3>
+    <pre id="preview" class="preview">Select a file.</pre>
+    <div class="warning">
+      <strong>Honest limit:</strong> no platform lets a website silently create agents inside your account or use your password. Direct buttons open the platform’s own install/prefilled form for you to confirm; guided packs are files you open in a repo/workspace you control. Models, quotas and permissions stay with that platform. Human approval stays required before publishing, sending, spending or deleting.
+    </div>
+  </section>
+</main>
+<footer class="wrap muted">Agent Foundry Studio · MIT · Generated agents are instructions, not a security boundary. Secrets belong in environment variables.</footer>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
